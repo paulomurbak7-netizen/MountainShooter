@@ -1,7 +1,7 @@
-#C
-COLOR_ORANGE=(255,128,0)
-COLOR_YELLOW=(255,255,128)
-COLOR_WHITE=(255,255,255)
+# C
+COLOR_ORANGE = (255, 128, 0)
+COLOR_YELLOW = (255, 255, 128)
+COLOR_WHITE = (255, 255, 255)
 
 # E
 ENTITY_SPEED = {
@@ -14,13 +14,13 @@ ENTITY_SPEED = {
     'Level1Bg6': 6,
 }
 
-#M
-MENU_OPTION=('NEW GAME 1P',
-             'NEW GAME 2P - COOPERATIVE',
-             'NEW GAME 2P - COOPERATIVE',
-             'SCORE',
-             'EXIT')
+# M
+MENU_OPTION = ('NEW GAME 1P',
+               'NEW GAME 2P - COOPERATIVE',
+               'NEW GAME 2P - COOPERATIVE',
+               'SCORE',
+               'EXIT')
 
-#W
-WIN_WIDTH=576
-WIN_HEIGHT=324
+# W
+WIN_WIDTH = 576
+WIN_HEIGHT = 324
